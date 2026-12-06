@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nvvegaswatch.com"
+        }
+      ],
+      "destination": "https://nvvegaswatch.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
